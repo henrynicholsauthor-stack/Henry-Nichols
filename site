@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Most Average Kid Ever | Henry Nichols</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Henry Nichols</div>
+            <ul>
+                <li><a href="#about">About the Book</a></li>
+                <li><a href="#author">The Author</a></li>
+                <li><a href="#buy">Order Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>The Most Average Kid Ever</h1>
+            <p class="subtitle">(Until I Wasn't)</p>
+            <p>A journey from being just another face in the crowd to discovering what makes you extraordinary.</p>
+            <a href="#about" class="btn">Explore the Story</a>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About the Book</h2>
+        <div class="container">
+            <p>Released in November 2025, this captivating middle-grade novel follows the life of a young protagonist who prides themselves on being perfectly average—until a series of unexpected events changes everything.</p>
+            <div class="book-details">
+                <ul>
+                    <li><strong>Title:</strong> The Most Average Kid Ever (Until I Wasn't)</li>
+                    <li><strong>Publication Date:</strong> November 25, 2025</li>
+                    <li><strong>ISBN:</strong> 978-1257420711</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="author" class="section alt-bg">
+        <h2>About Henry Nichols</h2>
+        <div class="container">
+            <p>Henry Nichols is a writer known for his engaging storytelling that resonates with young readers. His work often explores themes of identity, community, and personal growth.</p>
+        </div>
+    </section>
+
+    <footer id="buy">
+        <p>Find the book on <a href="https://openlibrary.org/works/OL44431081W/THE_MOST_AVERAGE_KID_EVER_(UNTIL_I_WASN%E2%80%99T)" target="_blank">Open Library</a> or your favorite bookseller.</p>
+        <p>&copy; 2026 Henry Nichols Fan Site</p>
+    </footer>
+</body>
+</html>
